@@ -1,6 +1,6 @@
 cask "meeting-transcriber@beta" do
-  version "0.10.0"
-  sha256 "4fa72431f61f0d92a0dc05a6f93da58ffa1913fb493abec47823c40998de3cd6"
+  version "0.11.0"
+  sha256 "81117c93a26b5016b7e150a227eae3524befb91fac07ce2bc6a22132b744e156"
 
   url "https://github.com/pasrom/meeting-transcriber/releases/download/v#{version}/MeetingTranscriber-#{version}.dmg"
   name "Meeting Transcriber (Beta)"
