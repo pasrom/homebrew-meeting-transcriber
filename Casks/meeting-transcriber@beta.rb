@@ -14,6 +14,8 @@ cask "meeting-transcriber@beta" do
 
   app "MeetingTranscriber.app"
 
+  uninstall login_item: "MeetingTranscriber"
+
   # Not here, because they are the user's own: recordings, live transcripts, voice
   # profiles, templates and the queue of unfinished jobs in Application Support.
   # Nor ~/Library/Application Support/FluidAudio, the speech and speaker models:
@@ -26,6 +28,7 @@ cask "meeting-transcriber@beta" do
         "~/Library/Application Support/MeetingTranscriber/app.meetingtranscriber.running",
         "~/Library/Application Support/MeetingTranscriber/huggingface",
         "~/Library/Application Support/MeetingTranscriber/ipc/pipeline_log.jsonl",
+        "~/Library/Application Support/MeetingTranscriber/Protocol Templates/.legacy-prompt-migrated",
         "~/Library/Application Support/MeetingTranscriber/recognition_log.jsonl",
         "~/Library/Application Support/MeetingTranscriber/stage_timing.jsonl",
         "~/Library/Caches/app.meetingtranscriber",
