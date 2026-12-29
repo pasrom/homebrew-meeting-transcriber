@@ -18,7 +18,7 @@ cask "meeting-transcriber" do
 
   # Not here, because they are the user's own: recordings, live transcripts, voice
   # profiles, templates and the queue of unfinished jobs in Application Support.
-  # The settings stay with the queue: without them, the app would write the notes of
+  # The settings stay with the queue: without them, the app could write the notes of
   # a waiting meeting with its default provider and not with the one the user chose.
   # Nor ~/Library/Application Support/FluidAudio, the speech and speaker models:
   # every app built on FluidAudio shares that folder.
