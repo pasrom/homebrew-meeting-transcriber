@@ -4,36 +4,38 @@ Auto-transcribe and summarize meetings. macOS menu bar app that detects active m
 
 ## Install
 
-**Stable release:**
+**Stable release**, from Homebrew's own repository, without this tap:
 ```bash
-brew tap pasrom/meeting-transcriber
-brew install --cask meeting-transcriber
+brew install --cask meetingtranscriber
 ```
+
+Installed `meeting-transcriber` from this tap? It still gets updates, but we recommend switching to the official cask once it offers your version or a newer one. See the note below. The beta stays in this tap.
 
 **Beta (pre-release / release candidate):**
 ```bash
-brew tap pasrom/meeting-transcriber
-brew install --cask meeting-transcriber@beta
+brew install --cask pasrom/meeting-transcriber/meeting-transcriber@beta
 ```
 
-> Note: The stable and beta casks conflict with each other. To switch between them, uninstall one before installing the other.
+> Note: All three casks install the same app, so only one can be installed at a time. To switch, quit the app, run `brew uninstall --cask` with the old name, without `--zap`, and then install the other one. Your files and settings stay. If you use *Launch at login*, turn it on again afterwards.
 
 ## Upgrade
 
 ```bash
+brew upgrade --cask meetingtranscriber
+# or, from this tap
 brew upgrade --cask meeting-transcriber
-# or
 brew upgrade --cask meeting-transcriber@beta
 ```
 
 ## Uninstall
 
 ```bash
+brew uninstall --cask meetingtranscriber
+# or, from this tap
 brew uninstall --cask meeting-transcriber
-# or
 brew uninstall --cask meeting-transcriber@beta
 ```
 
 ## Requirements
 
-- macOS 14+ (Sonoma) on Apple Silicon
+- macOS 14.2 or later on Apple Silicon

@@ -10,7 +10,10 @@ cask "meeting-transcriber@beta" do
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
-  conflicts_with cask: "meeting-transcriber"
+  conflicts_with cask: [
+    "meeting-transcriber",
+    "meetingtranscriber",
+  ]
 
   app "MeetingTranscriber.app"
 
